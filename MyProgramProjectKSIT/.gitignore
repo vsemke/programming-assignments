@@ -1,0 +1,58 @@
+
+*$py.class
+build/
+# Byte-compiled / optimized / DLL files
+*.cover
+.coverage
+.coverage.*
+coverage.xml
+data/*.csv
+data/*.db
+data/*.json
+data/*.sqlite
+develop-eggs/
+dist/
+# Distribution / packaging
+docs/_build/
+downloads/
+.DS_Store
+*.egg
+*.egg-info/
+.eggs/
+eggs/
+.env
+env/
+ENV/
+env.bak/
+htmlcov/
+.installed.cfg
+.ipynb_checkpoints
+# Jupyter Notebook
+# Don't ignore the entire lib directory, only specific files
+lib/__pycache__/
+lib/*.pyc
+lib64/
+nosetests.xml
+.nox/
+# OS files
+parts/
+pip-wheel-metadata/
+__pycache__/
+*.py[cod]
+*.py,cover
+.pytest_cache/
+.Python
+sdist/
+share/python-wheels/
+# Sphinx documentation
+# SQLite databases and data files
+Thumbs.db
+.tox/
+# Unit test / coverage reports
+var/
+.venv
+venv/
+venv.bak/
+# Virtual environments
+wheels/
+
