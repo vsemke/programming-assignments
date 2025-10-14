@@ -1,6 +1,6 @@
 # Группа ИТз-441 (ЛНР) Программирование компьютерной графики
 
-<iframe width="720" height="405" src="https://rutube.ru/play/embed/ebc3b45296cc75f0366c34f69ebeefac/?p=Q9TZhCi1KCbsg9FNsMkCrQ&skinColor=000000" frameBorder="0" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+[![Смотреть видео](https://pic.rutubelist.ru/video/2025-10-14/1c/e8/1ce805843e44d75cc6e6cff129a503b1.jpg)](https://rutube.ru/video/private/ebc3b45296cc75f0366c34f69ebeefac/?p=Q9TZhCi1KCbsg9FNsMkCrQ)
 
 # Практикум по программированию
 
