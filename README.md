@@ -1,6 +1,8 @@
-# Группа ИТз-441 (ЛНР)
+# Группа ИТз-441 (ЛНР) Программирование компьютерной графики
 
-# Практикум по программированию и Программирование компьютерной графики
+<iframe width="720" height="405" src="https://rutube.ru/play/embed/ebc3b45296cc75f0366c34f69ebeefac/?p=Q9TZhCi1KCbsg9FNsMkCrQ&skinColor=000000" frameBorder="0" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+
+# Практикум по программированию
 
 Репозиторий с выполненными заданиями по курсам «Практикум по программированию» и «Программирование компьютерной графики».  
 Каждый проект находится в отдельной папке и снабжён своим `README.md` с инструкциями по установке и запуску.
